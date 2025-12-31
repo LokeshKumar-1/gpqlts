@@ -1,4 +1,4 @@
-package com.gpqlts
+package com.gpqlts.learnapp
 
 import android.app.Application
 import com.facebook.react.PackageList

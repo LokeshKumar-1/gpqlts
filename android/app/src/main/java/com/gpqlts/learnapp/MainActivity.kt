@@ -1,4 +1,4 @@
-package com.gpqlts
+package com.gpqlts.learnapp
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
